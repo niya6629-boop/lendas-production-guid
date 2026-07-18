@@ -1,0 +1,262 @@
+/* =============================================
+   PROJETO LENDAS — Responsividade
+   Mobile-first: estilos base acima, expansão abaixo
+   ============================================= */
+
+/* ---- Tablet (768px+) ---- */
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 2rem;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .site-nav {
+    display: block !important;
+    position: static;
+    background: none;
+    border: none;
+    padding: 0;
+  }
+
+  .site-nav ul {
+    flex-direction: row;
+    gap: 0.25rem;
+  }
+
+  .site-nav a {
+    padding: 0.5rem 1rem;
+    border-bottom: none;
+    border: 1px solid transparent;
+    font-size: 0.8rem;
+  }
+
+  .site-nav a:hover,
+  .site-nav a.active {
+    padding-left: 1rem;
+    border-color: var(--color-border);
+  }
+
+  .hero {
+    padding: 7rem 0 4rem;
+  }
+
+  .rail-card {
+    width: 300px;
+  }
+
+  .rail-card--portrait {
+    width: 220px;
+  }
+
+  .requirements__box {
+    padding: 2.5rem;
+  }
+
+  .letter-document {
+    padding: 3rem;
+  }
+
+  .dossier__content {
+    padding: 2rem;
+  }
+
+  .file-tab {
+    font-size: 0.75rem;
+    padding: 1rem 1.25rem;
+  }
+}
+
+/* ---- Desktop (1024px+) ---- */
+
+@media (min-width: 1024px) {
+  .dossier {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 0;
+    min-height: 80vh;
+  }
+
+  .dossier__visual {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 0;
+  }
+
+  .dossier__info {
+    width: 55%;
+    border-left: none;
+  }
+
+  .paper-document {
+    margin-right: -1px;
+  }
+
+  .paper-document__image-wrap--portrait {
+    max-height: none;
+    height: 100%;
+  }
+
+  .dossier--portrait .dossier__visual {
+    width: 38%;
+  }
+
+  .dossier--portrait .dossier__info {
+    width: 62%;
+  }
+
+  .rail__arrow {
+    width: 60px;
+  }
+}
+
+/* ---- Desktop grande (1280px+) ---- */
+
+@media (min-width: 1280px) {
+  .dossier__visual {
+    width: 42%;
+  }
+
+  .dossier__info {
+    width: 58%;
+  }
+
+  .hero__title {
+    font-size: clamp(5.5rem, 9vw, 8.5rem);
+  }
+}
+
+/* ---- Ultrawide (1680px+) ----
+   Evita que o hero, o dossiê e a carta se esticem
+   demais em monitores muito largos; centraliza tudo
+   dentro de um teto de largura, mantendo o pano de
+   fundo do hero e a faixa escura em tela cheia. ---- */
+
+@media (min-width: 1680px) {
+  .container {
+    max-width: var(--max-width-wide);
+  }
+
+  .hero__content {
+    max-width: 800px;
+  }
+
+  .hero__title {
+    font-size: clamp(6rem, 7.5vw, 9.5rem);
+  }
+
+  .dossier {
+    max-width: 1500px;
+    margin: 0 auto;
+  }
+
+  .rail-card {
+    width: 320px;
+  }
+
+  .rail-card--portrait {
+    width: 235px;
+  }
+}
+
+/* ---- Mobile: menu overlay ---- */
+
+@media (max-width: 767px) {
+  .site-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: rgba(6, 6, 7, 0.97);
+    border-bottom: 1px solid var(--color-border);
+    padding: 0.5rem 1.25rem 1rem;
+    z-index: 99;
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .site-header__inner {
+    position: relative;
+  }
+
+  .hero {
+    padding: 5.5rem 0 3rem;
+    min-height: auto;
+  }
+
+  .hero__meta {
+    gap: 0.5rem;
+  }
+
+  .hero__meta div {
+    flex: 1 1 calc(50% - 0.5rem);
+    justify-content: center;
+  }
+
+  .dossier__name {
+    font-size: 2.25rem;
+  }
+
+  .paper-document {
+    box-shadow: 4px 4px 16px rgba(0, 0, 0, 0.5);
+  }
+
+  .paper-document__image-wrap--portrait {
+    max-width: 72vw;
+    margin: 0 auto;
+  }
+
+  .dossier__nav {
+    justify-content: center;
+  }
+
+  .letter-document {
+    padding: 1.75rem 1.25rem;
+  }
+
+  .letter-document p {
+    text-align: left;
+  }
+
+  .rail__arrow {
+    display: none;
+  }
+}
+
+/* ---- Mobile pequeno (< 480px) ---- */
+
+@media (max-width: 479px) {
+  html {
+    font-size: 15px;
+  }
+
+  .rail-card {
+    width: 78vw;
+  }
+
+  .rail-card--portrait {
+    width: 52vw;
+  }
+
+  .file-tab {
+    font-size: 0.62rem;
+    padding: 0.75rem 0.65rem;
+    letter-spacing: 0.1em;
+  }
+
+  .dossier__content {
+    padding: 1.25rem;
+  }
+
+  .requirements__box {
+    padding: 1.5rem 1.25rem;
+  }
+}

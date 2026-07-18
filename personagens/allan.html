@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dossiê confidencial de Allan — Guerreiro do Projeto Lendas.">
+  <title>Allan | Projeto Lendas</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="../index.html" class="site-logo">
+          Projeto Lendas
+          <span>Arquivo Confidencial</span>
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../index.html#personagens">Personagens</a></li>
+            <li><a href="../index.html#requisitos">Requisitos</a></li>
+            <li><a href="../agradecimento.html">Agradecimento</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="dossier">
+
+      <div class="dossier__visual">
+        <div class="paper-document">
+          <div class="paper-document__torn-top" aria-hidden="true"></div>
+          <div class="paper-document__image-wrap paper-document__image-wrap--landscape">
+            <img src="../assets/imagens/personagens/allan.png" alt="Allan — Guerreiro">
+            <div class="paper-document__ink" aria-hidden="true"></div>
+            <span class="paper-document__stamp">Confidencial</span>
+          </div>
+          <div class="paper-document__ui-buttons" aria-hidden="true">
+            <span class="paper-document__ui-btn"></span>
+            <span class="paper-document__ui-btn"></span>
+            <span class="paper-document__ui-btn"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dossier__info">
+        <div class="file-tabs" role="tablist" aria-label="Abas do dossiê">
+          <button class="file-tab active" role="tab" aria-selected="true" data-tab="personalidade" id="tab-btn-personalidade">Personalidade</button>
+          <button class="file-tab" role="tab" aria-selected="false" data-tab="historia" id="tab-btn-historia">História</button>
+          <button class="file-tab" role="tab" aria-selected="false" data-tab="emocional" id="tab-btn-emocional">Emocional</button>
+          <button class="file-tab" role="tab" aria-selected="false" data-tab="voz" id="tab-btn-voz">Direção de Voz</button>
+        </div>
+
+        <div class="dossier__content">
+          <h1 class="dossier__name">Allan</h1>
+          <p class="dossier__class">Classe: <span>Guerreiro</span></p>
+
+          <div class="tab-panel active" id="tab-personalidade" role="tabpanel" aria-labelledby="tab-btn-personalidade">
+            <h3>Perfil Comportamental</h3>
+            <p>Allan dificilmente procura problemas. Na maior parte do tempo, prefere aproveitar uma partida de futebol ou simplesmente estar ao lado dos amigos.</p>
+            <p>Apesar do jeito brincalhão e das constantes piadas, carrega suas próprias batalhas em silêncio. É alguém que ri fácil, mas pensa muito antes de agir quando a situação exige.</p>
+          </div>
+
+          <div class="tab-panel" id="tab-historia" role="tabpanel" aria-labelledby="tab-btn-historia">
+            <h3>História</h3>
+            <p>Quando acredita em alguma coisa, mesmo que pareça pequena para os outros, dificilmente volta atrás. É o primeiro a dar um passo quando ninguém sabe o que fazer, mantendo seus valores acima de qualquer situação.</p>
+            <p>No fim, o que realmente importa para ele nunca foi vencer um RPG ou chamar atenção, mas aproveitar cada momento ao lado das pessoas que considera sua família.</p>
+          </div>
+
+          <div class="tab-panel" id="tab-emocional" role="tabpanel" aria-labelledby="tab-btn-emocional">
+            <h3>Características Emocionais</h3>
+            <p>Allan esconde suas dificuldades atrás do humor. Prefere ser o alívio do grupo do que o centro das preocupações.</p>
+            <p>Sua lealdade é inabalável — quando alguém que ele ama está em risco, a brincadeira desaparece e o guerreiro emerge. Carrega um peso emocional que raramente verbaliza.</p>
+          </div>
+
+          <div class="tab-panel" id="tab-voz" role="tabpanel" aria-labelledby="tab-btn-voz">
+            <h3>Direção de Voz</h3>
+            <p>Tom jovem e descontraído na maior parte do tempo, com energia contagiante. A voz deve transmitir confiança natural, sem arrogância.</p>
+            <p>Nos momentos sérios, a interpretação precisa baixar o tom e revelar a profundidade emocional por trás das piadas. Evitar exageros cômicos — o humor de Allan é espontâneo, não forçado.</p>
+          </div>
+        </div>
+
+        <nav class="dossier__nav" aria-label="Navegação entre personagens">
+          <a href="../index.html" class="dossier__nav-link">← Início</a>
+          <a href="./vini.html" class="dossier__nav-link">Vini →</a>
+          <a href="./henry.html" class="dossier__nav-link">Henry</a>
+          <a href="./nick.html" class="dossier__nav-link">Nick</a>
+        </nav>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>Projeto Lendas — Curta Cinematográfico &copy; 2026. Todos os direitos reservados.</p>
+    </footer>
+
+  </div>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/dossier.js" defer></script>
+
+</body>
+</html>

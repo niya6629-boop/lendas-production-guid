@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projeto Lendas — Curta cinematográfico no universo Minecraft. Recrutamento de dubladores para personagens originais.">
+  <title>Projeto Lendas | Arquivo Confidencial</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="./index.html" class="site-logo">
+          Projeto Lendas
+          <span>Arquivo Confidencial</span>
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <ul>
+            <li><a href="./index.html">Início</a></li>
+            <li><a href="#personagens">Personagens</a></li>
+            <li><a href="#requisitos">Requisitos</a></li>
+            <li><a href="./agradecimento.html">Agradecimento</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <section class="hero">
+
+        <div class="hero__backdrop" aria-hidden="true">
+          <img src="./assets/imagens/personagens/nick.png" alt="">
+        </div>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <div class="hero__content">
+
+          <span class="hero__badge">
+            <i class="hero__badge-dot"></i>
+            PROJETO EM PRODUÇÃO
+          </span>
+
+          <h1 class="hero__title">
+            Projeto<br><em>Lendas</em>
+          </h1>
+
+          <p class="hero__subtitle">
+            Um curta cinematográfico criado dentro do universo Minecraft.
+            Quatro personagens. Uma história que precisa de vozes.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#personagens" class="hero__cta">Acessar Dossiês →</a>
+            <a href="#requisitos" class="hero__cta hero__cta--ghost">Ver Requisitos</a>
+          </div>
+
+          <dl class="hero__meta">
+            <div>
+              <dt>Status</dt>
+              <dd>Em Produção</dd>
+            </div>
+            <div>
+              <dt>Gênero</dt>
+              <dd>Mistério / Aventura</dd>
+            </div>
+            <div>
+              <dt>Personagens</dt>
+              <dd>04</dd>
+            </div>
+            <div>
+              <dt>Universo</dt>
+              <dd>Minecraft</dd>
+            </div>
+          </dl>
+
+        </div>
+
+      </section>
+
+      <section id="personagens" class="rail-section">
+        <div class="rail-section__head">
+          <div>
+            <p class="section-label">Dossiês</p>
+            <h2 class="section-title">Personagens</h2>
+          </div>
+          <p class="rail-section__hint">Arraste ou use as setas para navegar →</p>
+        </div>
+
+        <div class="rail">
+          <button class="rail__arrow rail__arrow--prev" type="button" aria-label="Ver personagem anterior">‹</button>
+
+          <ul class="rail__track" id="rail-track">
+
+            <li class="rail-card">
+              <a href="./personagens/allan.html" class="rail-card__link">
+                <div class="rail-card__image-wrap">
+                  <img src="./assets/imagens/personagens/allan.png" alt="Allan — Guerreiro" loading="lazy">
+                  <span class="rail-card__overlay" aria-hidden="true"></span>
+                </div>
+                <div class="rail-card__meta">
+                  <span class="rail-card__class">Guerreiro</span>
+                  <span class="rail-card__name">Allan</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="rail-card">
+              <a href="./personagens/vini.html" class="rail-card__link">
+                <div class="rail-card__image-wrap">
+                  <img src="./assets/imagens/personagens/vini.png" alt="Vini — Clérigo" loading="lazy">
+                  <span class="rail-card__overlay" aria-hidden="true"></span>
+                </div>
+                <div class="rail-card__meta">
+                  <span class="rail-card__class">Clérigo</span>
+                  <span class="rail-card__name">Vini</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="rail-card rail-card--portrait">
+              <a href="./personagens/henry.html" class="rail-card__link">
+                <div class="rail-card__image-wrap">
+                  <img src="./assets/imagens/personagens/henry.png" alt="Henry — Feiticeiro" loading="lazy">
+                  <span class="rail-card__overlay" aria-hidden="true"></span>
+                </div>
+                <div class="rail-card__meta">
+                  <span class="rail-card__class">Feiticeiro</span>
+                  <span class="rail-card__name">Henry</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="rail-card">
+              <a href="./personagens/nick.html" class="rail-card__link">
+                <div class="rail-card__image-wrap">
+                  <img src="./assets/imagens/personagens/nick.png" alt="Nick — Líder" loading="lazy">
+                  <span class="rail-card__overlay" aria-hidden="true"></span>
+                </div>
+                <div class="rail-card__meta">
+                  <span class="rail-card__class">Líder</span>
+                  <span class="rail-card__name">Nick</span>
+                </div>
+              </a>
+            </li>
+
+          </ul>
+
+          <button class="rail__arrow rail__arrow--next" type="button" aria-label="Ver próximo personagem">›</button>
+        </div>
+      </section>
+
+      <section id="requisitos" class="requirements">
+        <p class="section-label">Seleção</p>
+        <h2 class="section-title">Requisitos dos Dubladores</h2>
+        <div class="section-divider"></div>
+
+        <div class="requirements__box">
+          <p>Para participar do Projeto Lendas como dublador, é necessário atender aos seguintes critérios:</p>
+          <ul class="requirements__list">
+            <li>Ter 14 anos ou mais;</li>
+            <li>Ter disponibilidade para gravações futuras;</li>
+            <li>Ter comprometimento com o projeto e com os prazos combinados;</li>
+            <li>Aceitar receber direção durante a interpretação.</li>
+          </ul>
+          <p class="requirements__note">O curta possuirá uma segunda parte onde os personagens estarão mais velhos. Por isso, a continuidade vocal será essencial. A escolha dos dubladores levará em consideração não apenas a interpretação atual, mas também a capacidade de manter a identidade vocal dos personagens no futuro.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <nav class="site-footer__nav" aria-label="Navegação secundária">
+        <a href="./index.html">Início</a>
+        <a href="./personagens/allan.html">Allan</a>
+        <a href="./personagens/vini.html">Vini</a>
+        <a href="./personagens/henry.html">Henry</a>
+        <a href="./personagens/nick.html">Nick</a>
+        <a href="./agradecimento.html">Agradecimento</a>
+      </nav>
+      <p>Projeto Lendas — Curta Cinematográfico &copy; 2026. Todos os direitos reservados.</p>
+    </footer>
+
+  </div>
+
+  <script src="./js/main.js" defer></script>
+  <script src="./js/navigation.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dossiê confidencial de Vini — Clérigo do Projeto Lendas.">
+  <title>Vini | Projeto Lendas</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="../index.html" class="site-logo">
+          Projeto Lendas
+          <span>Arquivo Confidencial</span>
+        </a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="../index.html#personagens">Personagens</a></li>
+            <li><a href="../index.html#requisitos">Requisitos</a></li>
+            <li><a href="../agradecimento.html">Agradecimento</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="dossier">
+
+      <div class="dossier__visual">
+        <div class="paper-document">
+          <div class="paper-document__torn-top" aria-hidden="true"></div>
+          <div class="paper-document__image-wrap paper-document__image-wrap--landscape">
+            <img src="../assets/imagens/personagens/vini.png" alt="Vini — Clérigo">
+            <div class="paper-document__ink" aria-hidden="true"></div>
+            <span class="paper-document__stamp">Confidencial</span>
+          </div>
+          <div class="paper-document__ui-buttons" aria-hidden="true">
+            <span class="paper-document__ui-btn"></span>
+            <span class="paper-document__ui-btn"></span>
+            <span class="paper-document__ui-btn"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dossier__info">
+        <div class="file-tabs" role="tablist" aria-label="Abas do dossiê">
+          <button class="file-tab active" role="tab" aria-selected="true" data-tab="personalidade" id="tab-btn-personalidade">Personalidade</button>
+          <button class="file-tab" role="tab" aria-selected="false" data-tab="historia" id="tab-btn-historia">História</button>
+          <button class="file-tab" role="tab" aria-selected="false" data-tab="emocional" id="tab-btn-emocional">Emocional</button>
+          <button class="file-tab" role="tab" aria-selected="false" data-tab="voz" id="tab-btn-voz">Direção de Voz</button>
+        </div>
+
+        <div class="dossier__content">
+          <h1 class="dossier__name">Vini</h1>
+          <p class="dossier__class">Classe: <span>Clérigo</span></p>
+
+          <div class="tab-panel active" id="tab-personalidade" role="tabpanel" aria-labelledby="tab-btn-personalidade">
+            <h3>Perfil Comportamental</h3>
+            <p>Vini dificilmente passa despercebido. Gosta de compartilhar suas ideias, defender aquilo em que acredita e participar ativamente das conversas.</p>
+            <p>Tem um bom coração e está sempre disposto a ajudar quem está ao seu lado. Seu humor é constante, mas basta surgir um mistério para que toda brincadeira desapareça e a investigação se torne sua prioridade absoluta.</p>
+          </div>
+
+          <div class="tab-panel" id="tab-historia" role="tabpanel" aria-labelledby="tab-btn-historia">
+            <h3>História</h3>
+            <p>Entre os amigos, ganhou o apelido de "A Sombra da Mesa", resultado de uma sorte quase absurda durante campanhas de RPG. Esse apelido carrega tanto humor quanto respeito — Vini é alguém em quem o grupo confia quando as coisas ficam complicadas.</p>
+            <p>Mais do que isso, é alguém que enxerga seus amigos como parceiros de jornada, tratando cada um deles como um irmão.</p>
+          </div>
+
+          <div class="tab-panel" id="tab-emocional" role="tabpanel" aria-labelledby="tab-btn-emocional">
+            <h3>Características Emocionais</h3>
+            <p>Vini sente profundamente a responsabilidade de proteger quem ama. Quando um mistério surge, sua curiosidade se transforma em determinação quase obsessiva.</p>
+            <p>Por trás da extroversão existe alguém que se importa genuinamente com cada membro do grupo — e que se culpa quando não consegue ajudar.</p>
+          </div>
+
+          <div class="tab-panel" id="tab-voz" role="tabpanel" aria-labelledby="tab-btn-voz">
+            <h3>Direção de Voz</h3>
+            <p>Voz expressiva e articulada, com ritmo dinâmico. Deve soar como alguém que pensa enquanto fala, sempre engajado na conversa.</p>
+            <p>Nos momentos de investigação, o tom deve ficar mais contido e focado — a transição entre o humor leve e a seriedade absoluta precisa ser natural e convincente.</p>
+          </div>
+        </div>
+
+        <nav class="dossier__nav" aria-label="Navegação entre personagens">
+          <a href="./allan.html" class="dossier__nav-link">← Allan</a>
+          <a href="./henry.html" class="dossier__nav-link">Henry →</a>
+          <a href="./nick.html" class="dossier__nav-link">Nick</a>
+          <a href="../index.html" class="dossier__nav-link">Início</a>
+        </nav>
+      </div>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>Projeto Lendas — Curta Cinematográfico &copy; 2026. Todos os direitos reservados.</p>
+    </footer>
+
+  </div>
+
+  <script src="../js/main.js" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/dossier.js" defer></script>
+
+</body>
+</html>
